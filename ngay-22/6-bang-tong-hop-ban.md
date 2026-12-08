@@ -2,8 +2,8 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: 10
+- Thành viên và ngành: Nguyễn Tuấn Bách — Mobility / autonomous driving; Vũ Đình Đăng — Giáo dục / AI tutor
 
 ## A · Tổng hợp theo ngành
 
@@ -11,15 +11,14 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Mobility / autonomous driving (Nguyễn Tuấn Bách) | **Cao** — AI trực tiếp điều khiển xe, tổn hại là tính mạng và không đảo ngược được; người đi đường không biết và không phản đối được | **Injury** (tử vong, thương tích) ở cả 3 case; phụ: misinformation (người lái hiểu sai năng lực hệ thống ở Tesla; báo cáo thiếu cho cơ quan quản lý ở Cruise) | Case 1 Uber: Model (phân loại sai) → Safety system (chặn phanh) + UX (không cảnh báo), có căn cứ NTSB. Case 2 Tesla: UX + Safety system (giám sát người lái yếu), có căn cứ NHTSA; Model là giả thuyết. Case 3 Cruise: Safety system (logic sau va chạm), có căn cứ hồ sơ thu hồi; Model là giả thuyết | Rất cao ở 3 thời điểm: duyệt an toàn **trước** khi cấp phép chạy đường công cộng; **trong** khi chạy có giám sát mức tập trung của người lái và guardrail tự động (không tắt phanh khẩn cấp, dừng và chuyển người sau va chạm); **sau** sự cố báo cáo đầy đủ, đúng hạn cho cơ quan quản lý |
+| Giáo dục / AI tutor (Vũ Đình Đăng) | **Cao** — kết quả ảnh hưởng trực tiếp tới cơ hội vào đại học của học sinh, khó đảo ngược kịp thời và tác động lên hàng trăm nghìn người cùng lúc | **Opportunity loss** (mất suất đại học) kèm **unfair bias** (học sinh trường yếu, học sinh giỏi ở trường có lịch sử điểm thấp bị thiệt nhiều hơn) — case Ofqual A-level 2020 | **Giả thuyết:** Data và objective design (gần nhất với lớp Model trong system map) — thuật toán chuẩn hóa điểm theo lịch sử kết quả của từng trường, với mục tiêu giữ phân phối điểm giống các năm trước, nên học sinh giỏi bị kéo xuống theo thành tích chung của trường. Suy từ báo cáo công khai, chưa kiểm chứng được nội bộ hệ thống | Giáo viên hoặc hội đồng duyệt **trước khi công bố** mọi điểm bị hạ so với điểm dự đoán; kênh khiếu nại rõ ràng, có thời hạn và người chịu trách nhiệm; kiểm tra chênh lệch kết quả theo loại trường và nhóm học sinh **trước khi triển khai**; công khai cách tính để học sinh và trường đối chiếu |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Cả hai ngành đều **Cao**, nhưng khác loại. **Mobility** cao hơn về **mức nghiêm trọng**: tổn hại là tính mạng, xảy ra trong vài giây, không đảo ngược được. **Giáo dục** cao hơn về **quy mô**: một quyết định của thuật toán tác động lên hàng trăm nghìn học sinh cùng lúc, nhưng còn sửa được nếu phát hiện kịp, như chính phủ Anh đã quay lại dùng điểm giáo viên dự đoán. Bàn kết luận Mobility high stakes hơn vì tổn hại không thể đảo ngược | Uber ATG Tempe — 1 người đi bộ tử vong, ADS chỉ xác định va chạm 1,2 giây trước khi đâm (Nguyễn Tuấn Bách — Mobility) · Ofqual A-level 2020 — điểm bị hạ hàng loạt rồi phải quay lại dùng điểm giáo viên dự đoán (Vũ Đình Đăng — Giáo dục) |
+| Harm nào hay lặp lại? | Harm lens chính khác nhau theo ngành: **injury** ở Mobility, **opportunity loss** ở Giáo dục. Điểm lặp lại ở cả hai ngành là người chịu hại chính **không phải người vận hành hệ thống và không có tiếng nói khi AI quyết định**: người đi bộ ở Mobility, học sinh ở Giáo dục. Harm phụ cũng lặp lại: thiếu minh bạch (người dùng hoặc người bị ảnh hưởng không hiểu hệ thống làm gì) | Uber ATG Tempe và Cruise San Francisco — nạn nhân là người đi bộ (Nguyễn Tuấn Bách — Mobility) · Ofqual A-level 2020 — học sinh bị hạ điểm theo lịch sử của trường (Vũ Đình Đăng — Giáo dục) |
+| Layer nào hay bắt đầu lỗi? | Lỗi **không chỉ nằm ở model**. Ở Mobility, **Safety system** xuất hiện ở cả 3 case và có căn cứ từ cơ quan điều tra (NTSB, NHTSA, hồ sơ thu hồi). Ở Giáo dục, lỗi nằm ở **thiết kế mục tiêu và dữ liệu** (giữ phân phối điểm theo lịch sử trường), nhưng đây là **giả thuyết**. Pattern chung của bàn: lỗi bắt đầu từ **lựa chọn thiết kế của con người** (tắt phanh khẩn cấp, chọn tấp lề sau va chạm, chọn mục tiêu chuẩn hóa theo trường) chứ không phải năng lực model. Mức chắc chắn: có căn cứ với Mobility, giả thuyết với Giáo dục | Uber ATG Tempe — chặn phanh 1 giây, tắt AEB của Volvo · Cruise — collision detection subsystem chọn tấp lề thay vì đứng yên (Nguyễn Tuấn Bách — Mobility) · Ofqual A-level 2020 — chuẩn hóa theo lịch sử điểm của trường, giả thuyết (Vũ Đình Đăng — Giáo dục) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | **Cả hai, nhưng khác dạng.** **Giáo dục cần human-in-the-loop chặt hơn**: quyết định không cần ra trong vài giây, nên có thời gian để giáo viên hoặc hội đồng duyệt mọi điểm bị hạ **trước khi công bố**, kèm kênh khiếu nại. **Mobility cần guardrail tự động chặt hơn**: con người không kịp gạt quyết định trong 1–2 giây và dễ mất tập trung khi giám sát lâu, nên phải có phanh khẩn cấp luôn bật, giám sát mức tập trung người lái, quy tắc "dừng và chuyển người" sau va chạm. Cả hai ngành đều cần **kiểm tra trước khi triển khai** và **báo cáo minh bạch sau sự cố** | Uber ATG Tempe — người vận hành nhìn xuống 34% thời gian · Tesla Autopilot EA22-002 — 211 vụ đâm dù người lái chú ý có đủ thời gian phản ứng (Nguyễn Tuấn Bách — Mobility) · Ofqual A-level 2020 — điểm bị hạ được công bố trước khi có người duyệt, sau đó chính phủ phải đảo ngược (Vũ Đình Đăng — Giáo dục) |

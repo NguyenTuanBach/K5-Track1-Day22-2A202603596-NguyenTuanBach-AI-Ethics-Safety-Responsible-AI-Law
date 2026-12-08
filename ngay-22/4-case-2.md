@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — NHTSA điều tra Tesla Autopilot: 467 vụ va chạm, 13 vụ có người tử vong, thu hồi hơn 2 triệu xe (EA22-002, 2022–2024)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Tesla, Inc. · **Autopilot** (gồm Traffic-Aware Cruise Control và Autosteer), hệ thống hỗ trợ lái tự động một phần **cấp 2 (SAE Level 2)** trên Model Y, X, S, 3 [1] |
+| 2. Thời gian, địa điểm / bối cảnh | Mỹ · Cơ quan An toàn Giao thông Đường cao tốc Quốc gia (NHTSA), Văn phòng Điều tra Lỗi (ODI) mở Engineering Analysis **EA22-002** ngày 08/06/2022 và đóng ngày 25/04/2024; xe được **người dùng phổ thông** sử dụng hằng ngày trên đường công cộng, người lái phải giám sát liên tục [1] [2] |
+| 3. AI được dùng để làm gì | Autosteer phát hiện vạch kẻ đường, xe và vật thể xung quanh để **giữ xe trong làn**; TACC tự giữ tốc độ và khoảng cách với xe trước. Hệ thống điều khiển lái, tăng tốc, phanh "dưới sự giám sát trực tiếp của người lái" [1] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra:** NHTSA phân tích các vụ va chạm khi Autopilot đang bật và kết luận hệ thống **giám sát mức tập trung của người lái yếu** không tương xứng với khả năng điều khiển "dễ dãi" của Autopilot, tạo ra "critical safety gap" giữa kỳ vọng của người lái và năng lực thật của hệ thống, dẫn tới "foreseeable misuse and avoidable crashes". Tesla nộp thu hồi **23V838** ngày 12/12/2023 cho mọi xe có Autopilot (cập nhật phần mềm tăng cảnh báo). NHTSA đóng EA22-002 và mở **Recall Query RQ24-009** để đánh giá bản sửa đó có hiệu quả không [1] [2] |
+| 5. Số liệu có nguồn | **956** vụ va chạm được báo cáo tới 30/08/2023 đã được phân tích [1] [2] · **489** vụ bị loại (thiếu dữ liệu, lỗi xe kia, Autopilot không bật…), còn **467** vụ [1] [2] · trong đó **211** vụ phần đầu xe Tesla đâm xe/vật cản "with adequate time for an attentive driver to respond", **111** vụ lệch khỏi đường do người lái vô tình tắt Autosteer, **145** vụ lệch khỏi đường khi đường trơn ướt [1] [2] · **13** vụ có người tử vong với **14** người chết; **32** vụ có người bị thương với **54** người bị thương [1] · số xe trong phạm vi điều tra: **2.031.220** xe đời 2012–2023 [1] — [1] NHTSA ODI Resume EA22002, 25/04/2024; [2] TechCrunch, 26/04/2024 |
+| 6. Nguồn | [1] "ODI Resume — Investigation EA22002: Autopilot System Driver Controls" (Close Resume) · National Highway Traffic Safety Administration, Office of Defects Investigation · ngày đóng 25/04/2024 · https://static.nhtsa.gov/odi/inv/2022/INCLA-EA22002-14498.pdf <br> [2] "Tesla Autopilot investigation closed after feds find 13 fatal crashes related to misuse" · Sean O'Kane · TechCrunch · 26/04/2024 · https://techcrunch.com/2024/04/26/tesla-nhtsa-autopilot-investigation-closed-fatal-crashes/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (NHTSA [1]): Autopilot "invited greater driver confidence via its higher control authority and ease of engagement"; hệ thống kiểm soát người lái "did not sufficiently ensure driver attention and appropriate use"; có ít nhất 13 vụ tử vong "in which foreseeable driver misuse of the system played an apparent role"; Tesla tự thừa nhận trong hồ sơ thu hồi rằng phạm vi và mức nổi bật của các điều khiển "may be insufficient to prevent driver misuse" và cần "reduce mode confusion". TechCrunch [2] dẫn NHTSA: lỗ hổng trong dữ liệu telematics của Tesla tạo ra "uncertainty regarding the actual rate" xe bật Autopilot gặp va chạm. **Nhận định của tôi:** vấn đề cốt lõi không phải AI lái kém mà là **khoảng cách giữa cái tên, trải nghiệm "dễ bật" và năng lực thật** — người lái thấy xe tự giữ làn tốt trong phần lớn thời gian nên dần ngừng giám sát, đúng lúc hệ thống gặp tình huống nó không xử lý được. 211 vụ "có đủ thời gian để người lái chú ý phản ứng" cho thấy guardrail giám sát người lái là chỗ sửa rẻ và hiệu quả hơn sửa model. **Chưa có bằng chứng:** tỷ lệ va chạm thực tế trên mỗi dặm khi bật Autopilot so với lái tay (chính NHTSA nói dữ liệu không đủ); bản thu hồi 23V838 có giảm va chạm hay không (RQ24-009 đang đánh giá tại thời điểm nguồn); NHTSA không mô tả Autopilot dùng mô hình machine learning cụ thể nào — nguồn chỉ gọi là hệ thống tự động lái cấp 2 có khả năng phát hiện làn và vật thể; danh tính và chi tiết từng nạn nhân không được công bố trong nguồn. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khi Autopilot đang bật trên đường và **có một xe hoặc vật cản phía trước** mà hệ thống không phản ứng đủ, trong khi người lái đã rời chú ý vì tin xe "tự lái" — NHTSA mô tả 211 vụ đầu xe đâm vào xe/vật cản dù "có đủ thời gian cho một người lái chú ý phản ứng" [1]. Khoảnh khắc thứ hai: người lái chạm vô lăng làm **Autosteer tự tắt mà không nhận ra** (mode confusion) rồi xe lệch khỏi đường (111 vụ) [1] |
+| 2. Stakeholder bị ảnh hưởng | Người lái và hành khách xe Tesla · **người không dùng sản phẩm**: người ngồi trong xe khác bị Tesla đâm vào, người đi bộ và người đi xe đạp chung đường · gia đình nạn nhân · Tesla (thu hồi, điều tra, uy tín) · khoảng 2,03 triệu chủ xe phải cập nhật phần mềm [1] · NHTSA và hệ thống an toàn giao thông nói chung |
+| 3. Failure mode | **Tin AI quá mức (over reliance)** — căn cứ trực tiếp: NHTSA nói Autopilot "invited greater driver confidence", kiểm soát người lái yếu dẫn tới "foreseeable misuse", và có "indications of driver disengagement from the driving task" trong các nhóm va chạm [1]. **Bị dùng sai mục đích (misuse)** theo nghĩa rộng: NHTSA gọi là "foreseeable driver misuse", kể cả việc bật hệ thống trong điều kiện đường trơn "outside of Tesla's recommendations" (145 vụ) [1]. Tôi không chọn misuse/jailbreak theo nghĩa cố tình vượt rào vì nguồn không nói người lái cố tình qua mặt hệ thống. |
+| 4. Layer bắt đầu lỗi | **Có căn cứ từ NHTSA [1]: Giao diện (UX/HMI) và Safety system.** NHTSA xác định lỗi là "weak driver engagement system" (hệ thống cảnh báo/kiểm tra người lái — thuộc safety system) và "mode confusion" khi Autosteer tắt mà người lái không biết (thuộc giao diện); bản sửa 23V838 cũng nhắm vào "effectiveness of driver warnings" chứ không sửa khả năng nhận diện. **Model:** chưa đủ dữ liệu; giả thuyết là có góp phần ở những vụ không phát hiện vật cản đứng yên, nhưng NHTSA không kết luận về năng lực model. |
+| 5. Harm xảy ra là gì? | **Người lái và hành khách: đã xảy ra** — tử vong và bị thương; tổng cộng 14 người chết và 54 người bị thương trong 467 vụ được phân tích [1] (nguồn không tách bao nhiêu là người trong xe Tesla, bao nhiêu là người ngoài). **Người ở xe khác, người đi đường: đã xảy ra** ở 211 vụ Tesla đâm vào xe/vật cản [1]; mức thương vong riêng cho nhóm này nguồn không tách. **Gia đình nạn nhân: đã xảy ra** — mất người thân. **Tesla: đã xảy ra** — phải thu hồi 23V838 trên toàn bộ xe có Autopilot và bị NHTSA điều tra tiếp RQ24-009 [1]. **Chủ xe Tesla nói chung: nguy cơ** — nếu bản sửa không hiệu quả, rủi ro va chạm vẫn còn (chính là câu hỏi RQ24-009 đang đánh giá). |
+| 6. Harm lens | **Injury (tổn hại thể chất, tử vong)** · phụ: **misinformation** theo nghĩa người lái hiểu sai năng lực hệ thống ("critical safety gap between drivers' expectations ... and the system's true capabilities" [1]) · financial loss cho Tesla |
+| 7. Severity | **Nghiêm trọng:** NHTSA ghi nhận **13** vụ có người tử vong, **14** người chết, và "many more involving serious injuries" [1] |
+| 8. Scale | **467** vụ va chạm được phân tích, **14** người chết và **54** người bị thương [1]; phạm vi phơi nhiễm: **2.031.220** xe có Autopilot trong phạm vi điều tra và thu hồi [1] |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity và Scale lấy từ bảng "Failure Report Summary" và phần tóm tắt của NHTSA [1], đối chiếu với TechCrunch [2]. **Probability:** chấm cần tỷ lệ va chạm trên số dặm hoặc số xe khi Autopilot bật; NHTSA nói rõ "gaps in Tesla's telematic data create uncertainty regarding the actual rate" [2], nên tôi không tự chia 467/2.031.220 — số vụ được *báo cáo* không phải số vụ *thật*, và không có mẫu số dặm. **Frequency:** nguồn chỉ cho tổng tới 30/08/2023, phạm vi thời gian bắt đầu không được nêu rõ trong tài liệu ODI [1] (các báo khác ghi khác nhau), nên không quy ra được "bao nhiêu vụ mỗi năm" một cách đáng tin. |
